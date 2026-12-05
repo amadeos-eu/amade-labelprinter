@@ -30,7 +30,7 @@ public final class AmadeLabelPrinterApplication {
             return;
         }
         Optional<Path> file = file(args);
-        AmadeApplication.launch(APP, injector -> injector.getInstance(Windows.class).showMain(file),
+        AmadeApplication.launchSingle(APP, args, injector -> injector.getInstance(Windows.class).showMain(file),
                 new LabelPrinterModule());
     }
     // --8<-- [end:main]
